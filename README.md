@@ -1,4 +1,4 @@
-# Two-Particle Molecular Dynamics Simulation (Lennard-Jones Potential)
+# Two-Particle Molecular Dynamics Simulation 
 
 This project is from independent research and development conducted during my **Master of Science program in Computational Physics**. The entire methodology, analysis, and implementation of all numerical solvers were executed solely by me, and the full work is documented in the accompanying report and code.
 
